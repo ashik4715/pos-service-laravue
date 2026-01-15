@@ -1,0 +1,6 @@
+2024/09/01 04:46:59 [error] 32#32: *4 directory index of "/var/www/public/spica/" is forbidden, client: 172.18.0.1, server: _, request: "GET /spica/ HTTP/1.1", host: "localhost:7002"
+2024/09/01 04:47:09 [error] 32#32: *4 directory index of "/var/www/public/spica/" is forbidden, client: 172.18.0.1, server: _, request: "GET /spica/ HTTP/1.1", host: "localhost:7002"
+2024/09/01 04:47:41 [error] 32#32: *4 directory index of "/var/www/public/spica/" is forbidden, client: 172.18.0.1, server: _, request: "GET /spica/ HTTP/1.1", host: "localhost:7002"
+2024/09/01 04:47:42 [error] 32#32: *4 directory index of "/var/www/public/spica/" is forbidden, client: 172.18.0.1, server: _, request: "GET /spica/ HTTP/1.1", host: "localhost:7002"
+2024/09/01 04:47:52 [error] 32#32: *4 directory index of "/var/www/public/spica/" is forbidden, client: 172.18.0.1, server: _, request: "GET /spica/ HTTP/1.1", host: "localhost:7002"
+2024/09/01 04:48:23 [error] 32#32: *4 directory index of "/var/www/public/spica/" is forbidden, client: 172.18.0.1, server: _, request: "GET /spica/ HTTP/1.1", host: "localhost:7002"
